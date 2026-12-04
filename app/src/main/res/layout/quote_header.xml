@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="20dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:text="Криптокурс" android:textSize="30sp" android:textStyle="bold"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:text="Источник · CoinCap" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <LinearLayout android:layout_marginTop="16dp" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:labelFor="@+id/coin" android:text="Монета" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Spinner android:id="@id/coin" android:layout_width="match_parent" android:layout_height="48dp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:labelFor="@+id/fiat" android:text="Валюта цены" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Spinner android:id="@id/fiat" android:layout_width="match_parent" android:layout_height="48dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/current" android:textSize="26sp" android:textStyle="bold"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/status" android:accessibilityLiveRegion="polite" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/refresh" android:text="Обновить курс" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/access" style="?attr/borderlessButtonStyle" android:text="Ключ CoinCap" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <CheckBox android:id="@+id/automatic" android:text="Автообновление" android:layout_width="wrap_content" android:layout_height="48dp"/>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:labelFor="@+id/interval" android:text="Интервал" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner android:id="@id/interval" android:layout_width="wrap_content" android:minWidth="116dp" android:layout_height="48dp"/>
+    </LinearLayout>
+    <TextView android:text="История котировок" android:layout_marginTop="12dp" android:textStyle="bold" android:textSize="20sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/empty" android:text="Здесь появятся полученные котировки." android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
